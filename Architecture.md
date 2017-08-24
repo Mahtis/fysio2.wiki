@@ -19,13 +19,21 @@ In general, on the client side the authentication is purely based on passing the
 
 ## Related files
 App.js (check if a user is currenlty signed in)
+
 Login.js (handle log-ins)
+
 DatabaseConnector.js (handles actual fetch requests for current user, and logging in)
+
 application_controller.rb (define how requests are authenticated)
+
 authentication_controller.rb (defines logging in authentication, github authentication and getting current user)
+
 authenticate_user.rb (handles user log-ins)
+
 authenticate_api_request.rb (handles authenticating api requests)
+
 json_web_token.rb (defines how jwt's are encoded and decoded)
+
 omniauth.rb (contains list of OAuth providers)
 
 ## More info
