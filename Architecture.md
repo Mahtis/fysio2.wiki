@@ -17,6 +17,17 @@ For the Oauth authentication, only a link to 'auth/github' is needed to start th
 
 In general, on the client side the authentication is purely based on passing the auth_token in the request headers under 'Authorization'. The backend decodes this token and if it's a valid token and user, allows access.
 
+## Related files
+App.js (check if a user is currenlty signed in)
+Login.js (handle log-ins)
+DatabaseConnector.js (handles actual fetch requests for current user, and logging in)
+application_controller.rb (define how requests are authenticated)
+authentication_controller.rb (defines logging in authentication, github authentication and getting current user)
+authenticate_user.rb (handles user log-ins)
+authenticate_api_request.rb (handles authenticating api requests)
+json_web_token.rb (defines how jwt's are encoded and decoded)
+omniauth.rb (contains list of OAuth providers)
+
 ## More info
 [jwt gem](https://github.com/jwt/ruby-jwt)
 
