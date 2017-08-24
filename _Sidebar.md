@@ -1,5 +1,5 @@
 * [Home](https://github.com/Mahtis/fysio2/wiki/home)
-* [How it Works](https://github.com/Mahtis/fysio2/wiki/how-it-works)
+* [How to Use](https://github.com/Mahtis/fysio2/wiki/how-to-use)
 * [Architecture](https://github.com/Mahtis/fysio2/wiki/architecture)
 * [Development Guide](https://github.com/Mahtis/fysio2/wiki/development-guide)
 * [Testing](https://github.com/Mahtis/fysio2/wiki/testing)
