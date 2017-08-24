@@ -19,7 +19,11 @@ In general, on the client side the authentication is purely based on passing the
 
 ## More info
 [jwt tutorial](https://nebulab.it/blog/authentication-with-rails-jwt-and-react/)
+
 [jwt tutorial 2](https://www.pluralsight.com/guides/ruby-ruby-on-rails/token-based-authentication-with-ruby-on-rails-5-api)
+
 [jwt tutorial 3](https://vladimirponomarev.com/blog/authentication-in-react-apps-jwt)
+
 [Github OAuth page](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
+
 [Omniauth github page](https://github.com/omniauth/omniauth)
