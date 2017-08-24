@@ -9,16 +9,3 @@ Navigation bar contains buttons to change the view. Views determine which layers
 ## Adding publications to the repository
 
 TODO
-
-
-
-
-
-
-
-
-
-You can also select attributes from the drop-down from the layer name.
-Click on a publication name for additional information about that publication.
-Click on a group name to show the layers that belong to it.
-Clear your attribute selections with the clear button in the nav-bar.
