@@ -1,0 +1,1 @@
+Instructions for setting up the development environment for OSX and Linux and other development related stuff. Some study can be copied from Readme.
