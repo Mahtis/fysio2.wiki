@@ -18,6 +18,8 @@ For the Oauth authentication, only a link to 'auth/github' is needed to start th
 In general, on the client side the authentication is purely based on passing the auth_token in the request headers under 'Authorization'. The backend decodes this token and if it's a valid token and user, allows access.
 
 ## More info
+[jwt gem](https://github.com/jwt/ruby-jwt)
+
 [jwt tutorial](https://nebulab.it/blog/authentication-with-rails-jwt-and-react/)
 
 [jwt tutorial 2](https://www.pluralsight.com/guides/ruby-ruby-on-rails/token-based-authentication-with-ruby-on-rails-5-api)
