@@ -1,1 +1,1 @@
-* Home
+* [Home] [https://github.com/Mahtis/fysio2/wiki/home]
