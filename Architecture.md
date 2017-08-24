@@ -1,1 +1,18 @@
 Overview of the architecture (Rails backend, single page React app)
+
+[Authentication](#Authentication)
+
+# Authentication
+The authentication is handled entirely on the server side. The application has OAuth2 authentication via Github and also a traditional server-side username-password authentication.
+
+## Server side authentication
+On the backend, the application uses the [Omniauth-github gem](https://github.com/intridea/omniauth-github) for the OAuth authentication. For now there is only authentication via Github, but adding Facebook or other source is simple. Just install the specific gem and add it as a provider to the config/initializers/omniauth.rb file. The application needs to also be registered with the authentication provider (e.g. Github), where you specify your application request and callback addresses, and where you also receive a key and a secret code for your application that need to be passed on when making the authentication request. These key and secret codes need to be added to Rails, preferably as environment variables.
+
+The application's own authentication system uses the built-in rails functionality and hashes the passwords with [bcrypt-gem](https://github.com/codahale/bcrypt-ruby). Note that passwords are stored only in their hashed form so the original password cannot be restored later on.
+
+The authentication process proceeds so that if the authentication is done via Oauth, the username is extracted from the response and is searched from the database. If the user is found, a json web token is encoded from the username, expiration time (24 hours by default) and the application's secret key. This token is then stored into a 'auth_token' cookie. The token needs to attached to all requests that require authorization. If the the authentication is done via the application's own system, the backend searches for the user in the database and when it finds, compares the hashed version of the password to the one in the database. Again, if the authentication is successful, the 'auth_token' cookie is saved, and also the json representation of the user.
+
+## Client side authentication 
+For the Oauth authentication, only a link to 'auth/github' is needed to start the github authentication. 
+
+In general, on the client side the authentication is purely based on passing the auth_token in the request headers under 'Authorization'. The backend decodes this token and if it's a valid token and user, allows access.
