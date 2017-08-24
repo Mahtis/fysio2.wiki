@@ -1,0 +1,1 @@
+Overview of the architecture (Rails backend, single page React app)
