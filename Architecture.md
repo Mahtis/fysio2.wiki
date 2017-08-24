@@ -2,6 +2,8 @@ Overview of the architecture (Rails backend, single page React app)
 
 [Authentication](#Authentication)
 
+[Backend interaction](#Backend interaction) 
+
 # Authentication
 The authentication is handled entirely on the server side. The application has OAuth2 authentication via Github and also a traditional server-side username-password authentication.
 
@@ -48,3 +50,5 @@ omniauth.rb (contains list of OAuth providers)
 [Github OAuth page](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
 
 [Omniauth github page](https://github.com/omniauth/omniauth)
+
+# Backend interaction
