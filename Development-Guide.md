@@ -2,9 +2,11 @@ Instructions for setting up the development environment for OSX and Linux and ot
 
 # Setting up the development environment
 
-## Mac
+## Linux
 
-### Mac
+TODO
+
+## Mac
 
 #### Ruby on Rails
 
