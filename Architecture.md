@@ -52,3 +52,4 @@ omniauth.rb (contains list of OAuth providers)
 [Omniauth github page](https://github.com/omniauth/omniauth)
 
 # Backend interaction
+The backend is built like an API, and all interaction from the react-frontend with the Rails backend are handled with http-request using the javascript [fetch-library](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). Data is requested mostly in whole tables (i.e. all publications, all categories), and collected on page refresh. All backend interactions are handled by the DatabaseConnection class and all other classes that need to make requests to the backend just call DatabaseConnector's static methods. All queries need to have a header with a csrf-token because the Rails backend is protected against forgery. Additionally, queries that require authentication are performed with the header title 'Authorization' and the user's auth_token value.
