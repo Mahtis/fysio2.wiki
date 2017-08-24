@@ -10,9 +10,16 @@ On the backend, the application uses the [Omniauth-github gem](https://github.co
 
 The application's own authentication system uses the built-in rails functionality and hashes the passwords with [bcrypt-gem](https://github.com/codahale/bcrypt-ruby). Note that passwords are stored only in their hashed form so the original password cannot be restored later on.
 
-The authentication process proceeds so that if the authentication is done via Oauth, the username is extracted from the response and is searched from the database. If the user is found, a json web token is encoded from the username, expiration time (24 hours by default) and the application's secret key. This token is then stored into a 'auth_token' cookie. The token needs to attached to all requests that require authorization. If the the authentication is done via the application's own system, the backend searches for the user in the database and when it finds, compares the hashed version of the password to the one in the database. Again, if the authentication is successful, the 'auth_token' cookie is saved, and also the json representation of the user.
+The authentication process proceeds so that if the authentication is done via Oauth, the username is extracted from the response and is searched from the database. If the user is found, a json web token (jwt) is encoded from the username, expiration time (24 hours by default) and the application's secret key. This token is then stored into a 'auth_token' cookie. The token needs to attached to all requests that require authorization. If the the authentication is done via the application's own system, the backend searches for the user in the database and when it finds, compares the hashed version of the password to the one in the database. Again, if the authentication is successful, the 'auth_token' cookie is saved, and also the json representation of the user.
 
 ## Client side authentication 
 For the Oauth authentication, only a link to 'auth/github' is needed to start the github authentication. 
 
 In general, on the client side the authentication is purely based on passing the auth_token in the request headers under 'Authorization'. The backend decodes this token and if it's a valid token and user, allows access.
+
+## More info
+[jwt tutorial](https://nebulab.it/blog/authentication-with-rails-jwt-and-react/)
+[jwt tutorial 2](https://www.pluralsight.com/guides/ruby-ruby-on-rails/token-based-authentication-with-ruby-on-rails-5-api)
+[jwt tutorial 3](https://vladimirponomarev.com/blog/authentication-in-react-apps-jwt)
+[Github OAuth page](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
+[Omniauth github page](https://github.com/omniauth/omniauth)
