@@ -1,6 +1,6 @@
-[1. Browsing publications](#browsing-publications)
+1. [Browsing publications](#browsing-publications)
 
-[2. Adding publications to the repository](#adding-publications-to-the-repository)
+2. [Adding publications to the repository](#adding-publications-to-the-repository)
 
 ## Browsing publications
 
