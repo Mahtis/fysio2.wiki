@@ -57,7 +57,7 @@ Start Rails server with `rails s`. In another console window start Webpack with 
 
 And voilà! Your local repo is running in `http://localhost:3000/`.
 
-## Testing
+## Running tests
 
 For testing the Rails backend we use rspec. `bundle exec rspec` runs all the tests under `spec` folder.
 
