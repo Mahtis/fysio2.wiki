@@ -2,9 +2,9 @@ This section contains instructions for setting up development environment and ru
 
 ## Linux
 
-   install bundler
-   install bundler
-   install bundler
+    install bundler
+    install bundler
+    install bundler
 
     gem install bundler
     gem install rspec
