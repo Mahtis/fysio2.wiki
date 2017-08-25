@@ -23,6 +23,97 @@ This section contains instructions for setting up development environment and ru
     #Restart shell terminal, after which the following should work:
     type rbenv
 
+#3. ruby-build
+
+    git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+    rbenv install 2.3.1
+    rbenv global 2.3.1
+    #The following command should print something like: ~/.rbenv/shims/ruby
+    which ruby
+
+
+    #4. npm (https://gist.github.com/isaacs/579814#file-node-and-npm-in-30-seconds-sh)
+    echo 'export PATH=$HOME/local/bin:$PATH' >> ~/.bashrc
+    . ~/.bashrc
+    mkdir ~/local
+    mkdir ~/node-latest-install
+    cd ~/node-latest-install
+    curl http://nodejs.org/dist/node-latest.tar.gz | tar xz --strip-components=1
+    ./configure --prefix=~/local
+    make install # ok, fine, this step probably takes more than 30 seconds...
+    curl -L https://www.npmjs.org/install.sh | sh
+
+    #You should now be able to use the command: npm
+
+#5. rails
+
+    echo 'gem: --no-ri --no-rdoc' >> ~/.gemrc
+    gem install bundler
+    gem install rspec
+    gem install rake 
+    rbenv rehash
+    gem install rails -v 5.1.1
+    rbenv rehash
+
+#6. setup local
+
+    mkdir ~/Desktop/fysio2
+    cd ~/Desktop/fysio2
+    git init
+    git pull https://github.com/Mahtis/fysio2
+
+    #install yarn
+    cd ~/Desktop/fysio2
+    npm install -g yarn
+    yarn
+
+    #prepare rails
+    cd ~/Desktop/fysio2
+    bundle install
+    yarn install
+
+    rails db:migrate
+    rails db:seed
+
+    #add test users to database
+    rails console
+    User.create(name: 'user1', password: 'pass', role: 'user')
+    User.create(name: 'user2', password: 'pass', role: 'admin')
+    quit
+
+    #you need to have a matching user in the database for github login
+    rails console
+    User.create(name: 'yourGithubUsername', password: ''”, role: 'admin')
+    quit
+
+#7. usage
+
+    #download newest
+    cd ~/Desktop/fysio2
+    git pull https://github.com/Mahtis/fysio2
+    rails db:migrate
+
+    #start rails backend
+    cd ~/Desktop/fysio2
+    rails server -p 3000
+
+    #a different command is required to make OAuth work locally. Keys are acquired from Github
+    #go to github-> developer settings -> OAuth applications to create keys
+    rails server -p 3000 GITHUB_KEY="x" GITHUB_SECRET="x"
+
+
+    #start react frontend
+    cd ~/Desktop/fysio2
+    ./bin/webpack-dev-server --host 127.0.0.1
+
+    #run tests
+    cd ~/Desktop/fysio2
+    yarn test
+
+    #test manually
+    http://localhost:3000/
+
+
 ## Mac
 
 #### Ruby on Rails
