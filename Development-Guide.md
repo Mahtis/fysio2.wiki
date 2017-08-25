@@ -9,8 +9,8 @@ This section contains instructions for setting up development environment and ru
     sudo apt-get install libreadline-dev
     sudo apt-get install curl
 
-
 #2. rbenv installation
+
     git clone https://github.com/rbenv/rbenv.git ~/.rbenv
     cd ~/.rbenv && src/configure && make -C src
     echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
