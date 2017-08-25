@@ -6,6 +6,10 @@ This section contains instructions for setting up development environment and ru
     install bundler
     install bundler
 
+    all bundler
+    all bundler
+    all bundler
+
     gem install bundler
     gem install rspec
     gem install rake 
