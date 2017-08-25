@@ -4,16 +4,16 @@ This section contains instructions for setting up development environment and ru
 
 
 #1. some library installs needed:
-`sudo apt-get install build-essential zlib1g-dev libpq-dev git sqlite3 libsqlite3-dev`
-`sudo apt-get install libffi-dev`
-`sudo apt-get install libreadline-dev`
-`sudo apt-get install curl`
+1. `sudo apt-get install build-essential zlib1g-dev libpq-dev git sqlite3 libsqlite3-dev`
+1. `sudo apt-get install libffi-dev`
+1. `sudo apt-get install libreadline-dev`
+1. `sudo apt-get install curl`
 
 
 #2. rbenv installation
-`git clone https://github.com/rbenv/rbenv.git ~/.rbenv`
-`cd ~/.rbenv && src/configure && make -C src`
-`echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc`
+* `git clone https://github.com/rbenv/rbenv.git ~/.rbenv`
+* `cd ~/.rbenv && src/configure && make -C src`
+* `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc`
 
 `#Follow the instructions from this command:`
 `~/.rbenv/bin/rbenv init`
