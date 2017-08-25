@@ -2,12 +2,10 @@ This section contains instructions for setting up development environment and ru
 
 ## Linux
 
+   install bundler
+   install bundler
+   install bundler
 
-> sudo apt-get install build-essential zlib1g-dev libpq-dev git sqlite3 libsqlite3-dev
-> sudo apt-get install libffi-dev
-> sudo apt-get install libreadline-dev
-> sudo apt-get install curl
--ri --no-rdoc' >> ~/.gemrc
     gem install bundler
     gem install rspec
     gem install rake 
