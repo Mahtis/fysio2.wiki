@@ -7,7 +7,13 @@ This section contains instructions for setting up development environment and ru
 > sudo apt-get install libffi-dev
 > sudo apt-get install libreadline-dev
 > sudo apt-get install curl
-
+-ri --no-rdoc' >> ~/.gemrc
+    gem install bundler
+    gem install rspec
+    gem install rake 
+    rbenv rehash
+    gem install rails -v 4.2.7
+    rbenv rehash
 
 ## Mac
 
