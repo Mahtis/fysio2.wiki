@@ -57,10 +57,12 @@
     rake db:purge
     rake db:migrate
     rake db:seed
+    #or
+    rake db:reset
 
 9.
 
-    rollback migrations
+    #rollback migrations
     rails db:rollback
 
 
