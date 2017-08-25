@@ -2,20 +2,25 @@ This section contains instructions for setting up development environment and ru
 
 ## Linux
 
-    install bundler
-    install bundler
-    install bundler
+#1. some library installs needed:
+    sudo apt-get install build-essential zlib1g-dev libpq-dev git sqlite3 libsqlite3-dev
+    sudo apt-get install libffi-dev
+    sudo apt-get install libreadline-dev
+    sudo apt-get install curl
 
-    all bundler
-    all bundler
-    all bundler
 
-    gem install bundler
-    gem install rspec
-    gem install rake 
-    rbenv rehash
-    gem install rails -v 4.2.7
-    rbenv rehash
+#2. rbenv installation
+    git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+    cd ~/.rbenv && src/configure && make -C src
+    echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+
+    #Follow the instructions from this command:
+    ~/.rbenv/bin/rbenv init
+    #Probably need to do the following:
+    echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+
+    #Restart shell terminal, after which the following should work:
+    type rbenv
 
 ## Mac
 
