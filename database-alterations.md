@@ -50,6 +50,11 @@
 
 8.
 
+    You may need to add initializations to app/helpers/publication_creator.rb
+    Find a comparable field in the table you are adding a field to and add all the analogous statements.
+
+9.
+
     #migrate
     bin/rails db:migrate RAILS_ENV=development
 
@@ -60,7 +65,7 @@
     #or
     rake db:reset
 
-9.
+10.
 
     #rollback migrations
     rails db:rollback
