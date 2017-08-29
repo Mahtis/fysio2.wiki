@@ -16,8 +16,12 @@ We initially thought that that we wouldn't really need to touch much any of the 
 
 # Frontend
 
-TODO
+Frontend testing has been implemented with [Jest](https://facebook.github.io/jest/) (test runner) and [Enzyme](http://airbnb.io/enzyme/) (test utility for React). 
 
-# Integration tests
+The component structure of React allows writing quite thorough unit tests for each component. The test files for React components are under `/app/javascript/Components/__tests__`.
+
+Here are the coverage reports:
+
+# Integration/acception tests?
 
 TODO
