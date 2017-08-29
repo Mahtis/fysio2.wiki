@@ -1,6 +1,6 @@
 This section contains instructions for setting up development environment and running the repository locally.
 
-## Linux
+# Linux
 
 #1. some library installs needed
 
@@ -114,9 +114,9 @@ This section contains instructions for setting up development environment and ru
     http://localhost:3000/
 
 
-## Mac
+# Mac
 
-#### Ruby on Rails
+## Ruby on Rails
 
 Install [rbenv](https://github.com/rbenv/rbenv) with `brew install rbenv` and ruby-build plugin
 `brew install ruby-build`. (If you don't have [Homebrew](https://brew.sh/) installed, you can
@@ -140,18 +140,6 @@ Install Rails by running the following commands:
     
 Install needed Gems with `bundle install`.
 
-#### Generating documentation
-
-Install jsdoc
-
-    npm install -g jsdoc
-    
-Run jsdoc from project root directory
-
-    jsdoc -r app/javascript -d docs
-    
-Documentation can be found under docs directory
-
 #### Running the app
 
 We use [Yarn](https://yarnpkg.com/en/) for managing JS dependencies so you need to
@@ -167,7 +155,19 @@ Start Rails server with `rails s`. In another console window start Webpack with 
 
 And voilà! Your local repo is running in `http://localhost:3000/`.
 
-## Running tests
+# Generating documentation
+
+Install jsdoc
+
+    npm install -g jsdoc
+    
+Run jsdoc from project root directory
+
+    jsdoc -r app/javascript -d docs
+    
+Documentation can be found under docs directory
+
+# Running tests
 
 For testing the Rails backend we use rspec. `bundle exec rspec` runs all the tests under `spec` folder.
 
