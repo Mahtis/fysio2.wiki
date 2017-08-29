@@ -12,4 +12,6 @@ Navigation bar contains buttons to change the view. Views determine which layers
 
 ## Adding publications to the repository
 
-TODO
+In order to add publications to the repository, you have to log in. You can do this either with your Github credentials or by using the username and password created specifically for the repository.
+
+Once you are logged in, the "Add publication" button appears to the navigation bar. It opens up a form in which you can fill the information related to the publication. You can also choose the attributes you want to add to the publication. If attributes relevant to your publication are missing from the repository, you can also create them in the form.
