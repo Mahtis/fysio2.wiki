@@ -167,13 +167,13 @@ And voilà! Your local repo is running in `http://localhost:3000/`.
 
 # Running tests
 
-For testing the Rails backend we use rspec. `bundle exec rspec` runs all the tests under `spec` folder.
+For testing the Rails backend we use rspec. `bundle exec rspec` runs all the tests under `spec` folder. This also creates test coverage report in `coverage/index.html`
 
 We use [Jest](https://facebook.github.io/jest/) and [Enzyme](http://airbnb.io/enzyme/) for testing Java Script. Tests 
 are under `app/javascript/components/__tests__` and they can be run with `yarn test`. `yarn test:coverage`
 creates test coverage reports for Java Script components in `coverage/Icov-report/index.html`
 
-All tests are run in Travis CI.
+All tests are run in Travis CI when changes are pushed to Git.
 
 # Generating documentation
 
