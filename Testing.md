@@ -20,7 +20,7 @@ Frontend testing has been implemented with [Jest](https://facebook.github.io/jes
 
 The component structure of React allows writing quite thorough unit tests for each component. The test files for React components are under `/app/javascript/Components/__tests__`.
 
-Here are the coverage reports:
+Here is the test coverage report for React components:
 
 # Integration/acception tests?
 
