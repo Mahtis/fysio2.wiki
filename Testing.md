@@ -6,7 +6,7 @@ Here we describe how the system has been tested.
 
 2. [Frontend](#frontend)
 
-3. [Integration tests](#integration-tests)
+3. [Integration/acceptance tests](#integration-tests)
 
 # Backend
 
@@ -22,6 +22,6 @@ The component structure of React allows writing quite thorough unit tests for ea
 
 Here is the test coverage report for React components:
 
-# Integration/acception tests?
+# Integration/acceptance tests?
 
 TODO
