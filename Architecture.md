@@ -5,7 +5,15 @@ Overview of the system's technical architecture.
 2. [Authentication](#authentication)
 
 # Backend interaction
-The backend is built like an API, and all interaction from the react-frontend with the Rails backend are handled with http-request using the javascript [fetch-library](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). Data is requested mostly in whole tables (i.e. all publications, all categories), and collected on page refresh. All backend interactions are handled by the DatabaseConnection class and all other classes that need to make requests to the backend just call DatabaseConnector's static methods. All queries need to have a header with a csrf-token because the Rails backend is protected against forgery. Additionally, queries that require authentication are performed with the header title 'Authorization' and the user's auth_token value.
+The backend is built like an API, and all interaction from the React-frontend with the Rails backend are handled with http-request using the javascript [fetch-library](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). 
+
+Data is requested mostly in whole tables (i.e. all publications, all categories), and collected on page refresh. 
+
+All backend interactions are handled by the DatabaseConnection class and all other classes that need to make requests to the backend just call DatabaseConnector's static methods. 
+
+All queries need to have a header with a csrf-token because the Rails backend is protected against forgery. 
+
+Additionally, queries that require authentication are performed with the header title 'Authorization' and the user's auth_token value.
 
 # Authentication
 The authentication is handled entirely on the server side. The application has OAuth2 authentication via Github and also a traditional server-side username-password authentication.
