@@ -4,7 +4,9 @@ In this section we describe how the system has been tested.
 
 2. [Frontend](#frontend)
 
-3. [Acceptance criteria](#acceptance-criteria)
+3. [Continuous integration](#continuous-integration)
+
+4. [Acceptance criteria](#acceptance-criteria)
 
 # Backend
 
@@ -19,6 +21,12 @@ Frontend testing has been implemented with [Jest](https://facebook.github.io/jes
 The component structure of React allows writing quite thorough unit tests for each component. The test files for React components are under `/app/javascript/Components/__tests__`.
 
 Here is the test coverage report for React components:
+
+<add report here>
+
+# Continuous integration
+
+When code is pushed to master, tests are run in [Travis Continuous Ingeration](https://travis-ci.org) server. If tests pass, the new version is automatically deployed to Heroku.
 
 # Acceptance criteria
 
