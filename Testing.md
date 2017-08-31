@@ -20,6 +20,6 @@ The component structure of React allows writing quite thorough unit tests for ea
 
 Here is the test coverage report for React components:
 
-# Integration/acceptance tests?
+# Acceptance criteria
 
 TODO
