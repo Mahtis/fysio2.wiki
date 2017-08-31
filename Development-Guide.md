@@ -8,7 +8,7 @@ This section contains instructions for setting up development environment and ru
 
 4. [Generating documentation](#generating-documentation)
 
-
+5. [Version controlling](#version-controlling)
 
 # Linux
 
@@ -186,3 +186,7 @@ Run jsdoc from project root directory
     jsdoc -r app/javascript -d docs
     
 Documentation can be found under docs directory.
+
+# Version controlling
+
+Master branch is the production version of the software. Pushing changes directly to master is restricted. Pull requests can be accepted only if all tests pass, [Codeclimate](https://codeclimate.com) check passes and the code has been reviewed & approved by someone.
