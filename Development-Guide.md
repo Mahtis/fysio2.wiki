@@ -10,6 +10,8 @@ This section contains instructions for setting up development environment and ru
 
 5. [Version controlling](#version-controlling)
 
+6. [Deploying to Heroku](#deploying-to-heroku)
+
 # Linux
 
 #1. some library installs needed
@@ -190,3 +192,7 @@ Documentation can be found under docs directory.
 # Version controlling
 
 Master branch is the production version of the software. Pushing changes directly to master is restricted. Pull requests can be accepted only if all tests pass, [Codeclimate](https://codeclimate.com) check passes and the code has been reviewed & approved by someone.
+
+# Deploying to Heroku
+
+The application has been developed to primarily be ran on Heroku. To deploy the application to Heroku is quite simple. Just create a new application at Heroku and add two buildpacks: heroku/nodejs and heroku/ruby. To get the Github authentication to work, you need to set GITHUB_KEY and GITHUB_SECRET config variables, by inserting the Github-provided client_id and secret to them, respectively. The deployment pipeline can be customised easily from the Heroku dasboard, as can the config variables.
