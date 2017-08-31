@@ -1,8 +1,11 @@
-Overview of the architecture (Rails backend, single page React app)
+Overview of the system's technical architecture.
 
-[Authentication](#authentication)
+1. [Backend interaction](#backend-interaction) 
 
-[Backend interaction](#backend-interaction) 
+2. [Authentication](#authentication)
+
+# Backend interaction
+The backend is built like an API, and all interaction from the react-frontend with the Rails backend are handled with http-request using the javascript [fetch-library](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). Data is requested mostly in whole tables (i.e. all publications, all categories), and collected on page refresh. All backend interactions are handled by the DatabaseConnection class and all other classes that need to make requests to the backend just call DatabaseConnector's static methods. All queries need to have a header with a csrf-token because the Rails backend is protected against forgery. Additionally, queries that require authentication are performed with the header title 'Authorization' and the user's auth_token value.
 
 # Authentication
 The authentication is handled entirely on the server side. The application has OAuth2 authentication via Github and also a traditional server-side username-password authentication.
@@ -50,6 +53,3 @@ omniauth.rb (contains list of OAuth providers)
 [Github OAuth page](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
 
 [Omniauth github page](https://github.com/omniauth/omniauth)
-
-# Backend interaction
-The backend is built like an API, and all interaction from the react-frontend with the Rails backend are handled with http-request using the javascript [fetch-library](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). Data is requested mostly in whole tables (i.e. all publications, all categories), and collected on page refresh. All backend interactions are handled by the DatabaseConnection class and all other classes that need to make requests to the backend just call DatabaseConnector's static methods. All queries need to have a header with a csrf-token because the Rails backend is protected against forgery. Additionally, queries that require authentication are performed with the header title 'Authorization' and the user's auth_token value.
