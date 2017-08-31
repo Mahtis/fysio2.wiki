@@ -4,7 +4,7 @@ In this section we describe how the system has been tested.
 
 2. [Frontend](#frontend)
 
-3. [Integration/acceptance tests](#integration-tests)
+3. [Acceptance criterias](#acceptance-criterias)
 
 # Backend
 
