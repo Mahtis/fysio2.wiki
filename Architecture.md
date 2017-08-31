@@ -1,10 +1,13 @@
 Overview of the system's technical architecture.
 
-1. [Backend interaction](#backend-interaction) 
+1. [Technologies](#technologies)
 
 2. [Authentication](#authentication)
 
 # Backend interaction
+
+The app is built with Rails 5.1.1 backend and React frontend.
+
 The backend is built like an API, and all interaction from the React-frontend with the Rails backend are handled with http-request using the javascript [fetch-library](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). 
 
 Data is requested mostly in whole tables (i.e. all publications, all categories), and collected on page refresh. 
