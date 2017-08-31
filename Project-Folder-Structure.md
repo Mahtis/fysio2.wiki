@@ -11,7 +11,7 @@
 
 ### fysio2/app/javascript
 
-    Contains the front-end code that uses React.
+    Contains front-end code that uses React.
 
 ## fysio2/db
 
