@@ -24,10 +24,10 @@ Additionally, queries that require authentication are performed with the header 
 
 # Database structure
 
-![alt text](https://github.com/Mahtis/fysio2/blob/master/docs/diagrams/database_diagram.png "Application's database structure")
+![Database structure](https://github.com/Mahtis/fysio2/blob/master/docs/diagrams/database_diagram.png "Application's database structure")
 
 # Class structure
-![alt text](https://github.com/Mahtis/fysio2/blob/master/docs/diagrams/class_diagram.png "Application's class structure")
+![Class structure](https://github.com/Mahtis/fysio2/blob/master/docs/diagrams/class_diagram.png "Application's class structure")
 
 # Authentication
 The authentication is handled entirely on the server side. The application has OAuth2 authentication via Github and also a traditional server-side username-password authentication.
