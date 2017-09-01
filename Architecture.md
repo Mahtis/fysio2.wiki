@@ -2,7 +2,11 @@ Overview of the system's technical architecture.
 
 1. [Technologies](#technologies)
 
-2. [Authentication](#authentication)
+2. [Database structure](#database-structure)
+
+3. [Class structure](#class-structure)
+
+4. [Authentication](#authentication)
 
 # Technologies
 
@@ -17,6 +21,13 @@ All backend interactions are handled by the DatabaseConnection class and all oth
 All queries need to have a header with a csrf-token because the Rails backend is protected against forgery. 
 
 Additionally, queries that require authentication are performed with the header title 'Authorization' and the user's auth_token value.
+
+# Database structure
+
+![alt text](https://github.com/Mahtis/fysio2/blob/master/docs/diagrams/database_diagram.png "Application's database structure")
+
+# Class structure
+![alt text](https://github.com/Mahtis/fysio2/blob/master/docs/diagrams/class_diagram.png "Application's class structure")
 
 # Authentication
 The authentication is handled entirely on the server side. The application has OAuth2 authentication via Github and also a traditional server-side username-password authentication.
