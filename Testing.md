@@ -22,7 +22,7 @@ The component structure of React allows writing quite thorough unit tests for ea
 
 Here is the test coverage report for React components:
 
-![Coverage report](/blob/master/docs/diagrams/coverage.png)
+![Coverage report](https://github.com/Mahtis/fysio2/blob/master/docs/diagrams/coverage.png)
 
 # Continuous integration
 
