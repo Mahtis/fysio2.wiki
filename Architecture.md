@@ -4,7 +4,7 @@ Overview of the system's technical architecture.
 
 2. [Authentication](#authentication)
 
-# Backend interaction
+# Technologies
 
 The app is built with Rails 5.1.1 backend and React frontend.
 
