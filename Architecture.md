@@ -10,7 +10,7 @@ Overview of the system's technical architecture.
 
 # Technologies
 
-The app is built with Rails 5.1.1 backend and React frontend.
+The app is built with [Rails 5.1.1](http://weblog.rubyonrails.org/2017/4/27/Rails-5-1-final/) backend and [React](https://facebook.github.io/react/) frontend.
 
 The backend is built like an API, and all interaction from the React-frontend with the Rails backend are handled with http-request using the javascript [fetch-library](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). 
 
